@@ -1,0 +1,300 @@
+{
+  "app": "Samsung Members",
+  "package": "com.samsung.android.voc",
+  "activity": ".main.activity.MainActivity",
+  "generated_at": "2026-06-17T00:00:00",
+  "element_count": 14,
+  "verified_count": 0,
+  "note": "verified=false: 실제 기기에서 app_scanner.py로 재수집 필요. resource_id는 추정값 — Inspector XML로 검증 권장",
+  "elements": {
+    "tab_community": {
+      "label": "커뮤니티",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/tab_community",
+      "content_desc": "커뮤니티",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"커뮤니티\"]",
+      "class": "TextView",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "btn_write_post": {
+      "label": "글쓰기",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/fab_write",
+      "content_desc": "글쓰기",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"글쓰기\"]",
+      "class": "ImageButton",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "input_post_content": {
+      "label": "내용을 입력해 주세요",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/et_content",
+      "content_desc": "",
+      "bounds": "",
+      "xpath": "//*[@resource-id=\"com.samsung.android.voc:id/et_content\"]",
+      "class": "EditText",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "btn_submit_post": {
+      "label": "등록",
+      "text": "등록",
+      "resource_id": "com.samsung.android.voc:id/btn_submit",
+      "content_desc": "등록",
+      "bounds": "",
+      "xpath": "//*[@text=\"등록\"]",
+      "class": "Button",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "btn_my_post_options": {
+      "label": "더보기",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/btn_more",
+      "content_desc": "더보기",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"더보기\"]",
+      "class": "ImageButton",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": "",
+      "note": "첫 번째 게시글의 더보기(kebab) 버튼"
+    },
+    "btn_delete_post": {
+      "label": "삭제",
+      "text": "삭제",
+      "resource_id": "",
+      "content_desc": "삭제",
+      "bounds": "",
+      "xpath": "//*[@text=\"삭제\"]",
+      "class": "TextView",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": "",
+      "note": "더보기 바텀시트 내 삭제 메뉴"
+    },
+    "btn_confirm_delete": {
+      "label": "삭제",
+      "text": "삭제",
+      "resource_id": "android:id/button1",
+      "content_desc": "",
+      "bounds": "",
+      "xpath": "//*[@resource-id=\"android:id/button1\"]",
+      "class": "Button",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": "",
+      "note": "삭제 확인 다이얼로그의 확인 버튼"
+    },
+    "tab_home": {
+      "label": "홈",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/tab_home",
+      "content_desc": "홈",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"홈\"]",
+      "class": "TextView",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "tab_benefits": {
+      "label": "혜택",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/tab_benefits",
+      "content_desc": "혜택",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"혜택\"]",
+      "class": "TextView",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "tab_support": {
+      "label": "지원",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/tab_support",
+      "content_desc": "지원",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"지원\"]",
+      "class": "TextView",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "input_post_title": {
+      "label": "제목을 입력해 주세요",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/et_title",
+      "content_desc": "",
+      "bounds": "",
+      "xpath": "//*[@resource-id=\"com.samsung.android.voc:id/et_title\"]",
+      "class": "EditText",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": "",
+      "note": "존재하지 않을 수 있음 — 앱 버전에 따라 다름"
+    },
+    "my_post_first": {
+      "label": "내 게시글",
+      "text": "",
+      "resource_id": "com.samsung.android.voc:id/rv_post_list",
+      "content_desc": "",
+      "bounds": "",
+      "xpath": "(//*[@resource-id=\"com.samsung.android.voc:id/item_post\"])[1]",
+      "class": "RecyclerView",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": "",
+      "note": "최신 게시글 첫 번째 아이템"
+    },
+    "btn_back": {
+      "label": "뒤로",
+      "text": "",
+      "resource_id": "",
+      "content_desc": "뒤로",
+      "bounds": "",
+      "xpath": "//*[@content-desc=\"뒤로\"]",
+      "class": "ImageButton",
+      "clickable": true,
+      "source": "manual",
+      "verified": false,
+      "verified_at": ""
+    },
+    "label_community_title": {
+      "label": "커뮤니티",
+      "text": "커뮤니티",
+      "resource_id": "com.samsung.android.voc:id/tv_toolbar_title",
+      "content_desc": "",
+      "bounds": "",
+      "xpath": "//*[@text=\"커뮤니티\"]",
+      "class": "TextView",
+      "clickable": false,
+      "source": "manual",
+      "verified": false,
+      "verified_at": "",
+      "note": "게시 완료 후 커뮤니티 화면 복귀 확인용"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "community_post_and_delete",
+      "name": "커뮤니티 게시글 작성 → 확인 → 삭제",
+      "description": "커뮤니티 탭에서 테스트 게시글을 작성하고, 게시 완료 후 삭제합니다.",
+      "steps": [
+        {
+          "action": "launch",
+          "desc": "Samsung Members 앱 재실행"
+        },
+        {
+          "action": "wait",
+          "ms": 2500,
+          "desc": "앱 초기 로딩 대기"
+        },
+        {
+          "action": "click",
+          "target": "tab_community",
+          "desc": "커뮤니티 탭 탭"
+        },
+        {
+          "action": "wait",
+          "ms": 1500,
+          "desc": "커뮤니티 화면 로딩 대기"
+        },
+        {
+          "action": "verify_screen",
+          "desc": "커뮤니티 화면 크래시 없음 확인"
+        },
+        {
+          "action": "click",
+          "target": "btn_write_post",
+          "desc": "글쓰기 버튼 탭"
+        },
+        {
+          "action": "wait",
+          "ms": 1500,
+          "desc": "글쓰기 화면 로딩 대기"
+        },
+        {
+          "action": "input_text",
+          "target": "input_post_content",
+          "text": "[SMembersTest] 자동화 테스트 게시글 — 자동 삭제됩니다",
+          "desc": "게시글 내용 입력"
+        },
+        {
+          "action": "wait",
+          "ms": 500,
+          "desc": "입력 완료 대기"
+        },
+        {
+          "action": "click",
+          "target": "btn_submit_post",
+          "desc": "게시글 등록 버튼 탭"
+        },
+        {
+          "action": "wait",
+          "ms": 3000,
+          "desc": "게시 처리 및 커뮤니티 복귀 대기"
+        },
+        {
+          "action": "verify_screen",
+          "desc": "게시 후 화면 정상 확인 (크래시 없음)"
+        },
+        {
+          "action": "click",
+          "target": "btn_my_post_options",
+          "desc": "첫 번째 게시글 더보기 버튼 탭"
+        },
+        {
+          "action": "wait",
+          "ms": 800,
+          "desc": "더보기 메뉴 표시 대기"
+        },
+        {
+          "action": "click",
+          "target": "btn_delete_post",
+          "desc": "삭제 메뉴 탭"
+        },
+        {
+          "action": "wait",
+          "ms": 800,
+          "desc": "삭제 확인 다이얼로그 대기"
+        },
+        {
+          "action": "click",
+          "target": "btn_confirm_delete",
+          "desc": "삭제 확인 버튼 탭"
+        },
+        {
+          "action": "wait",
+          "ms": 1500,
+          "desc": "삭제 처리 대기"
+        },
+        {
+          "action": "verify_screen",
+          "desc": "삭제 완료 후 화면 정상 확인"
+        }
+      ]
+    }
+  ]
+}
